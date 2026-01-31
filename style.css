@@ -1,0 +1,200 @@
+
+/* DESIGN VARIABLES */
+:root {
+	--primary-bg: #0b0c10;      /* Deep Black */    
+	--secondary-bg: #1f2833;    /* Dark Blue */
+	--electric-blue: #66fcff;   /* Neon/Cyan Blue */
+	--dim-blue: #45a29e;        /* Muted Cyan */
+	--text-white: #ffffff;
+	--text-gray: #c5c6c7;
+}
+
+
+body {
+	font-family: 'Segoe UI', sans-serif;
+	margin: 0;
+	line-height: 1.6 ;
+	background-color: var(--primary-bg);       /* Setting the dark back ground */
+	color: var(--text-gray);                 /* Setting default text to light gray */
+	
+}
+
+
+header {
+	background: var(--secondary-bg);
+	color:var(--electric-blue);           /* Neon Blue for the logo/nav */
+	padding: 15px 0;
+	border-bottom: 2px solid var(--electric-blue);      /* Glowing border effect */
+	position: sticky;  /* Keeps header visible during scroll */
+	top: 0;
+	z-index: 1000;
+}
+	/* UPDATE NAV LINKS TO GLOW */
+nav {
+	display: flex;  
+	justify-content: space-around;
+	align-items: center;
+}
+
+nav ul {
+	display: flex;
+	list-style: none;
+	gap: 25px;
+}
+
+
+nav ul li a {
+	color: var(--text-white);
+	text-decoration: none;
+	transition: 0.3s;
+	font-weight: bold;
+}
+
+
+nav ul li a:hover {
+	color: var(--electric-blue);
+	text-shadow: 0 0 8px var(--electric-blue);
+}
+
+	/* HERO ANIMATIONS */
+@keyframes neonPulse {
+	0% {
+		text-shadow: 0 0 5px var(--electric-blue);
+		box-shadow: 0 0 5px var(--electric-blue);
+	}
+	50% {
+		text-shadow: 0 0 20px var(--electric-blue);
+		box-shadow: 0 0 20px var(--electric-blue);
+	}
+	100% {
+		text-shadow: 0 0 5px var(--electric-blue);
+		box-shadow: 0 0 5px var(--electric-blue);
+	}
+}
+
+
+.hero {
+	height: 65vh;
+    background: linear-gradient(180deg, #0b0c10 0%, 16213e 100%);
+	color: var(--white);
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+}
+
+	.hero h1 {
+		color: var(--electric-blue);
+		font-size: 3rem;
+		letter-spacing: 5px;
+		animation: neonPulse 3s infinite ease-in-out;
+	}
+
+.btn-main {
+	display: inline-block;
+	background: transparent;
+	color: var(--electric-blue);
+	border: 2px solid var(--electric-blue);
+	padding: 15px 40px;
+	border-radius: 5px;
+	text-decoration: none;
+	font-weight: bold;
+	animation: neonPulse 2s infinite ease-in-out;
+	transition: 0.3s;
+}
+
+	.btn-main:hover {
+		background: var(--electric-blue);
+		color: var(--primary-bg);
+	}
+
+section {
+	padding: 60px 20px;
+	max-width: 850px;
+	margin: 40px auto;
+	background: var(--secondary-bg);
+	border-radius: 10px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+	color: var(--electric-blue);
+}
+
+/* FORMS */
+form input, form textarea {
+	width: 100%;
+	background: #0b0c10;
+	border: 1px solid var(--dim-blue);
+	color: white;
+	padding: 12px;
+	margin-bottom: 15px;
+	border-radius: 5px;
+}
+
+.btn-submit {
+	background: var(--electric-blue);
+	color: var(--primary-bg);
+	border: none;
+	padding: 15px;
+	width: 100%;
+	font-weight: bold;
+	cursor: pointer;
+	border-radius: 5px;
+}
+
+footer {
+	text-align: center;
+	padding: 30px;
+	color: var(--dim-blue);
+	font-size: 0.9rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

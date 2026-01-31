@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl"> </ -- Setting the language and Right-to-Left direction -- />
+<head>
+	<meta charset="UTF-8">
+	</ -- SEO & Responsiveness: Ensures the site scales correctly on mobile devices -- />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	</ -- SEO: Meta description for search engine crawlers -- />
+	<meta name="description" content="High-quality web development project for computer science finals.">
+	
+	<title>Final Web Project | CS Major</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+	</ -- Header Section: Contains the navigation bar -- />
+	<header>
+		<nav>
+			<div class="logo">TechVision</div>
+			<ul>
+					<li><a href="#home">Home</a></li>
+					<li><a href="#about">About</a></li>
+					<li><a href="#contact">Contact</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		
+			</ -- Hero Section: The main landing area (First impression) -- />
+			<section id="home" class="hero">
+				<h1>Modern Web Architecture</h1>
+				<p>This project showcases a <strong> Modern Dark Interface</strong>. It utilizes CSS Variables and Keyframe Animations to create a dynamic user experience.</p>
+			    </ -- Using anchor for zero warnings on cursor: pointer -- />
+				<a href="javascript:void(0)" class="btn-main" onclick="welcomeAlert()">Explore More</a>
+			</section>
+						
+			</ -- Content Section: Semantic grouping of information -- />
+			<section id="about">
+				<h2>Project Overview</h2>
+				<p>This project demonstrates the seperation of concerns (SoC) principle by isolating structure, style, and logic. And an Advanced UI/UX with Neon Pulse intergration</p>
+			</section>
+
+			</ -- Contact Section: Form handling and data input -- />
+			<section id="contact">
+			<h2>System Inquiry</h2>
+			<form id="contactform">
+				<input type="text" placeholder="Yonatan Michaeli" required>  </ -- Built-in HTML validation -- />
+				<input type="email" placeholder="Access /yonatanm27@zvialod.com" required>
+				<textarea placeholder=" Data / Focus on your main tasks first"></textarea>
+				<button type="submit" class="btn-submit">Initialize Submission</button>
+		</form>
+	</section>
+
+	<footer>
+	<p>&copy; 2026 TechVision Systems | Computer Science Verified Finals project </p>
+	</footer>
+
+	</ -- Script Injection: Loaded at the end to ensure the DOM is fully parsed -- />
+	<script src="script.js"></script>
+	</body>
+	</html>
